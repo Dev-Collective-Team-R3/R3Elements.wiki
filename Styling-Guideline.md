@@ -1,0 +1,1 @@
+This includes the styling guideline that members of R3 are going to follow to build the framework and individual components.
